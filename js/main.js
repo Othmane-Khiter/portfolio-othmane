@@ -6,12 +6,14 @@
 
   function closeNav() {
     nav.classList.remove('is-open');
+    document.body.classList.remove('nav-open');
     toggle.setAttribute('aria-expanded', 'false');
     toggle.setAttribute('aria-label', 'Ouvrir le menu');
   }
 
   function openNav() {
     nav.classList.add('is-open');
+    document.body.classList.add('nav-open');
     toggle.setAttribute('aria-expanded', 'true');
     toggle.setAttribute('aria-label', 'Fermer le menu');
   }
